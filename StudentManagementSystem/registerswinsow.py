@@ -10,14 +10,27 @@ window.config(bg = "white")
 
 def clear():
     login1 = entry_1.get()
+    password = entry_2.get()
+
+    if login1 == "" or password == "":
+        label = Label(window, text="Заполните все поля!",
+              fg="red", font=("Arial", 18))
+        label.place(x=700, y=650)
 
 
-    entry_1.delete(0 , END)
-    entry_2.delete(0,END)
 
-    Label(window, text=f"Добро пожаловать, {login1}!!!",
-          font=("Arial", 20, ),
-          fg="green", bg="white").place(x=700, y=650)
+    else:
+        entry_1.delete(0, END)
+        entry_2.delete(0, END)
+
+        label2 = Label(window,text=f"Добро пожаловать, {login1}!",font=("Arial", 18),fg="green",bg="white")
+        label2.place(x=700, y=650)
+
+
+
+    # Label(window, text=f"Добро пожаловать, {login1}!",
+    #       font=("Arial", 20, ),
+    #       fg="green", bg="white").place(x=700, y=650)
 
 
 register_label = Label(window, text = "Registrator" , font = ("Arial", 40, "bold") , fg = "dark blue" , bg = "white")
