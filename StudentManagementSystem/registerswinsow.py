@@ -15,7 +15,7 @@ def clear():
     entry_1.delete(0 , END)
     entry_2.delete(0,END)
 
-    Label(window, text=f"Добро пожаловать, {login1}!",
+    Label(window, text=f"Добро пожаловать, {login1}!!!",
           font=("Arial", 20, ),
           fg="green", bg="white").place(x=700, y=650)
 
